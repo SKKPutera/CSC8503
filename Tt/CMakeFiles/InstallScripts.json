@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/c6048825/Documents/CSC8503/CSC8503/Tt/cmake_install.cmake",
+		"C:/Users/c6048825/Documents/CSC8503/CSC8503/Tt/OpenGLRendering/cmake_install.cmake",
+		"C:/Users/c6048825/Documents/CSC8503/CSC8503/Tt/NCLCoreClasses/cmake_install.cmake",
+		"C:/Users/c6048825/Documents/CSC8503/CSC8503/Tt/CSC8503CoreClasses/cmake_install.cmake",
+		"C:/Users/c6048825/Documents/CSC8503/CSC8503/Tt/CSC8503/cmake_install.cmake",
+		"C:/Users/c6048825/Documents/CSC8503/CSC8503/Tt/GLTFLoader/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\Tt\CSC8503CoreClasses\CMakeFiles\CSC8503CoreClasses.dir\cmake_pch.cxx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\BehaviourTrees\BehaviourAction.h">
+      <Filter>AI\BehaviourTrees</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\BehaviourTrees\BehaviourNode.h">
+      <Filter>AI\BehaviourTrees</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\BehaviourTrees\BehaviourNodeWithChildren.h">
+      <Filter>AI\BehaviourTrees</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\BehaviourTrees\BehaviourSelector.h">
+      <Filter>AI\BehaviourTrees</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\BehaviourTrees\BehaviourSequence.h">
+      <Filter>AI\BehaviourTrees</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\Navigation\NavigationGrid.h">
+      <Filter>AI\Navigation</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\Navigation\NavigationMap.h">
+      <Filter>AI\Navigation</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\Navigation\NavigationMesh.h">
+      <Filter>AI\Navigation</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\Navigation\NavigationPath.h">
+      <Filter>AI\Navigation</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\PushdownAutomata\PushdownMachine.h">
+      <Filter>AI\PushdownAutomata</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\PushdownAutomata\PushdownState.h">
+      <Filter>AI\PushdownAutomata</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\StateMachines\StateMachine.h">
+      <Filter>AI\StateMachines</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\AABBVolume.h">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\CapsuleVolume.h">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\CollisionDetection.h">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\CollisionVolume.h">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\OBBVolume.h">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\QuadTree.h">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\Ray.h">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\SphereVolume.h">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Debug.h" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\GLTFRenderObject.h" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\GameObject.h" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\GameWorld.h" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Networking\NetworkObject.h">
+      <Filter>Networking</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Networking\NetworkState.h">
+      <Filter>Networking</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Networking\NetworkSystem.h">
+      <Filter>Networking</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Physics\Constraint.h">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Physics\OrientationConstraint.h">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Physics\PhysicsObject.h">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Physics\PhysicsSystem.h">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Physics\PositionConstraint.h">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\RenderObject.h" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Transform.h" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\callbacks.h">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\enet.h">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\list.h">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\protocol.h">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\time.h">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\types.h">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\utility.h">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\win32.h">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\BehaviourTrees\BehaviourSelector.cpp">
+      <Filter>AI\BehaviourTrees</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\BehaviourTrees\BehaviourSequence.cpp">
+      <Filter>AI\BehaviourTrees</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\Navigation\NavigationGrid.cpp">
+      <Filter>AI\Navigation</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\Navigation\NavigationMesh.cpp">
+      <Filter>AI\Navigation</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\PushdownAutomata\PushdownMachine.cpp">
+      <Filter>AI\PushdownAutomata</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\PushdownAutomata\PushdownState.cpp">
+      <Filter>AI\PushdownAutomata</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\AI\StateMachines\StateMachine.cpp">
+      <Filter>AI\StateMachines</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\CapsuleVolume.cpp">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\CollisionDetection.cpp">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Collision\QuadTree.cpp">
+      <Filter>Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Debug.cpp" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\GLTFRenderObject.cpp" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\GameObject.cpp" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\GameWorld.cpp" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Networking\NetworkObject.cpp">
+      <Filter>Networking</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Networking\NetworkState.cpp">
+      <Filter>Networking</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Networking\NetworkSystem.cpp">
+      <Filter>Networking</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Physics\OrientationConstraint.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Physics\PhysicsObject.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Physics\PhysicsSystem.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Physics\PositionConstraint.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\RenderObject.cpp" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\Transform.cpp" />
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\callbacks.c">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\compress.c">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\host.c">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\list.c">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\packet.c">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\peer.c">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\protocol.c">
+      <Filter>enet</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\enet\win32.c">
+      <Filter>enet</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\Tt\CSC8503CoreClasses\CMakeFiles\CSC8503CoreClasses.dir\Debug\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\Tt\CSC8503CoreClasses\CMakeFiles\CSC8503CoreClasses.dir\Release\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\c6048825\Documents\CSC8503\CSC8503\CSC8503CoreClasses\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="AI">
+      <UniqueIdentifier>{101C70CC-FFDF-3486-80C9-1ABC710CC24A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AI\BehaviourTrees">
+      <UniqueIdentifier>{BA901B3F-871A-3F2C-8B83-CF253FE28D06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AI\Navigation">
+      <UniqueIdentifier>{9B26BA3B-1F75-3467-A425-644CD141B479}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AI\PushdownAutomata">
+      <UniqueIdentifier>{BACD9FDB-6B2C-366C-8666-65B184F83F6E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AI\StateMachines">
+      <UniqueIdentifier>{9E29D4F3-CEE0-38C6-9D09-1F5926C9D678}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Collision">
+      <UniqueIdentifier>{316D2C43-9806-316E-9B76-A673D2B5C719}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Networking">
+      <UniqueIdentifier>{D903BB0E-A8FF-333C-9444-25E4110500BD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics">
+      <UniqueIdentifier>{F3D0DE3C-DF44-364A-B17A-797D58438DD9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Precompile Header File">
+      <UniqueIdentifier>{945CAF9C-4154-32AE-A267-B82639007806}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{539C6092-6729-3945-9B1C-7970F99C94AC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="enet">
+      <UniqueIdentifier>{12BBDE7E-8018-3EDB-8B4E-81D4B07E29DB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CSC8503CoreClasses.dir\\Debug\\Collision\\CapsuleVolume.obj",
+            "outputs": [
+                "CSC8503CoreClasses.dir\\Debug\\Collision\\CapsuleVolume.cpp.obj.dt.module.json",
+                "CSC8503CoreClasses.dir\\Debug\\Collision\\CapsuleVolume.cpp.obj.dt.d.json",
+                "C:/Users/c6048825/Documents/CSC8503/CSC8503/Tt/CSC8503CoreClasses/CSC8503CoreClasses.dir/Debug//cmake_pch.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

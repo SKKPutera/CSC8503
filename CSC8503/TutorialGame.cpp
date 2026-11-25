@@ -302,7 +302,7 @@ void TutorialGame::InitWorld() {
 	world.ClearAndErase();
 	physics.Clear();
 
-	//InitMixedGridWorld(10, 10, 3.5f, 3.5f);
+	InitMixedGridWorld(10, 10, 3.5f, 3.5f);
 
 	InitGameExamples();	
 	InitDefaultFloor();	

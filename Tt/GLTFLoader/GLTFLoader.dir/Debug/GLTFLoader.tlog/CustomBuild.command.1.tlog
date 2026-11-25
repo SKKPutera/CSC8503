@@ -1,0 +1,10 @@
+^C:\USERS\C6048825\DOCUMENTS\CSC8503\CSC8503\GLTFLOADER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/c6048825/Documents/CSC8503/CSC8503 -BC:/Users/c6048825/Documents/CSC8503/CSC8503/Tt --check-stamp-file C:/Users/c6048825/Documents/CSC8503/CSC8503/Tt/GLTFLoader/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

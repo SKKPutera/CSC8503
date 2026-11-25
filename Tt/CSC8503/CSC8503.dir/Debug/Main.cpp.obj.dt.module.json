@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CSC8503.dir\\Debug\\Main.obj",
+            "outputs": [
+                "CSC8503.dir\\Debug\\Main.cpp.obj.dt.module.json",
+                "CSC8503.dir\\Debug\\Main.cpp.obj.dt.d.json",
+                "C:/Users/c6048825/Documents/CSC8503/CSC8503/Tt/CSC8503/CSC8503.dir/Debug//cmake_pch.pch"
+            ],
+            "requires": []
+        }
+    ]
+}
