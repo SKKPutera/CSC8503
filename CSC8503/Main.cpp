@@ -259,6 +259,86 @@ void TestPushdownAutomata(Window* w) {
 		}
 	}
 }
+
+struct StringPacket : public GamePacket {
+	char stringData[256];
+
+	StringPacket(const std::string& message) {
+		type = BasicNetworkMessages::String_Message;
+
+		size = (short)message.length();
+
+		memcpy(stringData, message.data(), size);
+	}
+
+	std::string GetStringFromData() {
+		return std::string(stringData, size);
+	}
+};
+
+class TestNetworkingSystem : public NetworkSystem {
+public:
+	TestNetworkingSystem() {}
+
+	~TestNetworkingSystem() = default;
+
+	void StartServer(int port, int maxClients) {
+		InitialiseServer(port, maxClients);
+	}
+
+	void StartClient(int a, int b, int c, int d, int port) {
+		InitialiseClient(a, b, c, d, port);
+	}
+
+	void SendToServer(GamePacket& packet) {
+		SendClientPacket(packet);
+	}
+
+	void SendToClients(GamePacket& packet) {
+		BroadcastServerPacket(packet);
+	}
+
+	void Update() {
+		UpdateNetwork();
+	}
+
+	void ReceivePacketFromClient(GamePacket* payload, int source = -1) override {
+		if (payload->type == BasicNetworkMessages::String_Message) {
+			StringPacket* packet = (StringPacket*)payload;
+			std::cout << "Server received message: "
+				<< packet->GetStringFromData() << std::endl;
+		}
+	}
+
+	void ReceivePacketFromServer(GamePacket* payload) override {
+		if (payload->type == BasicNetworkMessages::String_Message) {
+			StringPacket* packet = (StringPacket*)payload;
+			std::cout << "Client received message: "
+				<< packet->GetStringFromData() << std::endl;
+		}
+	}
+};
+void TestNetworking() {
+	TestNetworkingSystem network;
+
+	int port = NetworkSystem::GetDefaultPort();
+
+	network.StartServer(port, 1);
+	network.StartClient(127, 0, 0, 1, port);
+
+	for (int i = 0; i < 100; ++i) {
+		if (i == 30) {
+			StringPacket serverMessage("Server says hello!");
+			StringPacket clientMessage("Client says hello!");
+			network.SendToClients(serverMessage);
+			network.SendToServer(clientMessage);
+		}
+
+		network.Update();
+
+		std::this_thread::sleep_for(std::chrono::milliseconds(10));
+	}
+}
 /*
 
 The main function should look pretty familar to you!
@@ -274,7 +354,8 @@ hide or show the
 int main() {
 	TestStateMachine();
 	TestPathfinding();
-	TestBehaviourTree();
+	//TestBehaviourTree();
+	TestNetworking();
 
 	NCL::WindowInitialisation windotInit{
 		.width = 1280,
