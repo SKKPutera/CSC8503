@@ -17,6 +17,7 @@ namespace NCL {
 
             StateMachine* stateMachine;
             float counter;
+            
         };
     }
 }

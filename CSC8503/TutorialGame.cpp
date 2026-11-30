@@ -121,6 +121,10 @@ void TutorialGame::UpdateGame(float dt) {
 		world.GetMainCamera().SetYaw(angles.y);
 	}
 
+	if (testStateObject) {
+		testStateObject->Update(dt);
+	}
+
 	UpdateKeys();
 
 	if (useGravity) {
@@ -303,6 +307,10 @@ void TutorialGame::InitWorld() {
 	physics.Clear();
 
 	InitMixedGridWorld(10, 10, 3.5f, 3.5f);
+
+	BridgeConstraintTest();
+
+	testStateObject = AddStateObjectToWorld(Vector3(0, 10, 0));
 
 	InitGameExamples();	
 	InitDefaultFloor();	
@@ -668,4 +676,48 @@ void TutorialGame::MoveSelectedObject() {
 			}
 		}
 	}
+}
+
+void TutorialGame::BridgeConstraintTest() {
+	Vector3 cubeSize = Vector3(8, 8, 8);
+
+	float invCubeMass = 5;
+	int numLinks = 10;
+	float maxDistance = 30;
+	float cubeDistance = 20;
+
+	Vector3 startPos = Vector3(500, 500, 500);
+	GameObject* start = AddCubeToWorld(startPos + Vector3(0, 0, 0), cubeSize, 0);
+	GameObject* end = AddCubeToWorld(startPos + Vector3((numLinks + 2) * cubeDistance,0,0), cubeSize, 0);
+
+	GameObject* previous = start;
+
+	for (int i = 0; i < numLinks; ++i) {
+		GameObject* block = AddCubeToWorld(startPos + Vector3((i + 1) * cubeDistance, 0, 0), cubeSize, invCubeMass);
+		PositionConstraint* constraint = new PositionConstraint(previous, block, maxDistance);
+		world.AddConstraint(constraint);
+		previous = block;
+	}
+	PositionConstraint* constraint = new PositionConstraint(previous, end, maxDistance);
+	world.AddConstraint(constraint);
+}
+
+StateGameObject* TutorialGame::AddStateObjectToWorld(const Vector3& position) {
+	StateGameObject* apple = new StateGameObject();
+
+	SphereVolume* volume = new SphereVolume(0.5f);
+	apple->SetBoundingVolume(volume);
+	apple->GetTransform()
+		.SetScale(Vector3(2, 2, 2))
+		.SetPosition(position);
+
+	apple->SetRenderObject(new RenderObject(apple->GetTransform(), sphereMesh, glassMaterial));
+	apple->SetPhysicsObject(new PhysicsObject(apple->GetTransform(), apple->GetBoundingVolume()));
+
+	apple->GetPhysicsObject()->SetInverseMass(1.0f);
+	apple->GetPhysicsObject()->InitSphereInertia();
+
+	world.AddGameObject(apple);
+
+	return apple;
 }
